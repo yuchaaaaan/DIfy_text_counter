@@ -1,36 +1,36 @@
-# Text Counter Plugin
+# テキストカウンタープラグイン
 
-**Author:** your-name  
-**Version:** 0.0.1  
-**Type:** Tool Plugin
+**作成者:** your-name  
+**バージョン:** 0.0.1  
+**タイプ:** ツールプラグイン
 
-## 📝 Description
+## 📝 説明
 
-Text Counter is a powerful Dify plugin that provides detailed character analysis for any text input. It counts total characters, words, lines, and provides a breakdown of Japanese character types (hiragana, katakana, kanji, alphabets, and numbers).
+テキストカウンターは、テキスト入力に対して詳細な文字分析を提供する強力な Dify プラグインです。総文字数、単語数、行数をカウントし、日本語の文字種（ひらがな、カタカナ、漢字、英字、数字）の内訳を提供します。
 
-## ✨ Features
+## ✨ 機能
 
-- **Total Character Count**: Count all characters including spaces
-- **Character Count (No Spaces)**: Count characters excluding spaces, newlines, and tabs
-- **Word Count**: Count the number of words in the text
-- **Line Count**: Count the number of lines
-- **Japanese Character Breakdown**:
-  - ひらがな (Hiragana)
-  - カタカナ (Katakana)
-  - 漢字 (Kanji)
-  - English Alphabets (a-z, A-Z)
-  - Numbers (0-9)
+- **総文字数**: スペースを含むすべての文字をカウント
+- **総文字数（スペース除く）**: スペース、改行、タブを除いた文字数をカウント
+- **単語数**: テキスト内の単語数をカウント
+- **行数**: 行数をカウント
+- **日本語文字種別内訳**:
+  - ひらがな
+  - カタカナ
+  - 漢字
+  - 英字 (a-z, A-Z)
+  - 数字 (0-9)
 
-## 🚀 Usage
+## 🚀 使い方
 
-### In Dify Applications
+### Dify アプリケーションでの使用
 
-1. Install the Text Counter plugin from the Dify Marketplace or upload the `.difypkg` file
-2. Add the "Text Counter" tool to your workflow or agent
-3. Connect the text input parameter
-4. The tool will output a detailed character count report
+1. Dify マーケットプレイスからテキストカウンタープラグインをインストールするか、`.difypkg` ファイルをアップロード
+2. ワークフローまたはエージェントに「テキストカウンター」ツールを追加
+3. テキスト入力パラメータを接続
+4. ツールが詳細な文字カウントレポートを出力します
 
-### Example Output
+### 出力例
 
 ```
 文字数カウント結果:
@@ -49,62 +49,62 @@ Text Counter is a powerful Dify plugin that provides detailed character analysis
 ━━━━━━━━━━━━━━━━━━━━
 ```
 
-## 📋 Use Cases
+## 📋 ユースケース
 
-- **Content Creation**: Monitor article length and character distribution
-- **Translation Quality Check**: Verify character type distribution in Japanese text
-- **Writing Analysis**: Analyze text composition and balance
-- **Form Validation**: Check text length before submission
-- **SEO Optimization**: Monitor character counts for meta descriptions and titles
+- **コンテンツ作成**: 記事の長さや文字分布を監視
+- **翻訳品質チェック**: 日本語テキストの文字種分布を確認
+- **ライティング分析**: テキストの構成とバランスを分析
+- **フォームバリデーション**: 送信前のテキスト長をチェック
+- **SEO 最適化**: メタディスクリプションやタイトルの文字数を監視
 
-## 🔧 Technical Details
+## 🔧 技術詳細
 
-- **Language**: Python 3.12+
-- **Dependencies**: Standard library only (no external APIs required)
-- **Authentication**: None required
-- **Storage**: No persistent storage needed
+- **言語**: Python 3.12+
+- **依存関係**: 標準ライブラリのみ（外部 API 不要）
+- **認証**: 不要
+- **ストレージ**: 永続ストレージ不要
 
-## 📦 Installation
+## 📦 インストール
 
-### From Dify Marketplace
-1. Go to Dify Plugin Marketplace
-2. Search for "Text Counter"
-3. Click "Install"
+### Dify マーケットプレイスから
+1. Dify プラグインマーケットプレイスへアクセス
+2. 「テキストカウンター」を検索
+3. 「インストール」をクリック
 
-### From Package File
-1. Download the `text_counter.difypkg` file
-2. Go to Dify → Plugins → Install from file
-3. Upload the package file
+### パッケージファイルから
+1. `text_counter.difypkg` ファイルをダウンロード
+2. Dify → プラグイン → ファイルからインストール へ移動
+3. パッケージファイルをアップロード
 
-### For Development
+### 開発用
 ```bash
-# Clone or create the plugin
+# プラグインをクローンまたは作成
 dify plugin init
 
-# Install dependencies
+# 依存関係のインストール
 cd text_counter
 python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 
-# Run in development mode
+# 開発モードで実行
 python -m main
 ```
 
-## 🤝 Contributing
+## 🤝 コントリビューション
 
-Contributions are welcome! Please feel free to submit issues or pull requests.
+コントリビューションを歓迎します！issue や pull request をお気軽に送信してください。
 
-## 📄 License
+## 📄 ライセンス
 
-This plugin is released under the MIT License.
+このプラグインは MIT ライセンスの下でリリースされています。
 
-## 🔗 Links
+## 🔗 リンク
 
-- [Dify Official Website](https://dify.ai/)
-- [Dify Plugin Documentation](https://docs.dify.ai/plugins)
-- [Report Issues](https://github.com/your-repo/text-counter-plugin/issues)
+- [Dify 公式サイト](https://dify.ai/)
+- [Dify プラグインドキュメント](https://docs.dify.ai/plugins)
+- [問題を報告](https://github.com/yuchaaaaan/DIfy_text_counter/issues)
 
 ---
 
-**Note**: This plugin processes text locally and does not send any data to external servers.
+**注意**: このプラグインはテキストをローカルで処理し、外部サーバーにデータを送信しません。
