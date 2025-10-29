@@ -1,0 +1,34 @@
+identity:
+  name: "text_counter"
+  author: "your-name"
+  label:
+    en_US: "Text Counter"
+    zh_Hans: "字符计数器"
+    pt_BR: "Contador de Texto"
+    ja_JP: "文字数カウンター"
+description:
+  human:
+    en_US: "Count characters, words, lines, and Japanese character types in text"
+    zh_Hans: "统计文本中的字符数、单词数、行数和日文字符类型"
+    pt_BR: "Contar caracteres, palavras, linhas e tipos de caracteres japoneses no texto"
+    ja_JP: "テキストの文字数、単語数、行数、日本語文字種別をカウントします"
+  llm: "A tool that analyzes text and returns detailed character counts including total characters, words, lines, and Japanese character type breakdown (hiragana, katakana, kanji, alphabets, numbers)."
+parameters:
+  - name: text
+    type: string
+    required: true
+    label:
+      en_US: "Input Text"
+      zh_Hans: "输入文本"
+      pt_BR: "Texto de Entrada"
+      ja_JP: "入力テキスト"
+    human_description:
+      en_US: "The text to analyze and count"
+      zh_Hans: "要分析和计数的文本"
+      pt_BR: "O texto a ser analisado e contado"
+      ja_JP: "分析してカウントするテキスト"
+    llm_description: "The text content to be analyzed. Can be any string including Japanese characters."
+    form: llm
+extra:
+  python:
+    source: tools/text_counter.py
